@@ -1,0 +1,6 @@
+node_modules/
+session/
+session-old/
+*.backup
+.env
+.env.*
